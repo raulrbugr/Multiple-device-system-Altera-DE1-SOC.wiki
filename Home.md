@@ -47,4 +47,4 @@ potentiometer to vary the values.
 ### Mote
 
 Temperature and humidity values ​​are displayed in the lower left quadrant
-captured from the speck.
+captured from the mote.
